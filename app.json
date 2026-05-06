@@ -1,0 +1,16 @@
+{
+  "expo": {
+    "name": "筋トレ記録",
+    "slug": "workout-tracker",
+    "version": "1.0.0",
+    "orientation": "portrait",
+    "userInterfaceStyle": "light",
+    "android": {
+      "package": "com.workouttracker.app",
+      "adaptiveIcon": {
+        "backgroundColor": "#FF6B35"
+      }
+    },
+    "plugins": ["expo-sqlite"]
+  }
+}
